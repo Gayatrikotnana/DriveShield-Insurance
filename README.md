@@ -1,6 +1,33 @@
-# DriveShield Insurance Management System
+# DriveShield – Vehicle Insurance Management System
 
-A full-stack vehicle insurance application built using React.js and Spring Boot Microservices.
+A full-stack vehicle insurance management application built using **Java, Spring Boot Microservices, React, and MySQL**.
+
+DriveShield simplifies the vehicle insurance process, including customer registration, vehicle and driver management, insurance quotations, policy generation, payments, policy history, and cancellation.
+
+### Key Features
+- Customer Registration and Login
+- Vehicle Information Management
+- Driver Information Management
+- Insurance Premium Calculation
+- Policy Creation and Management
+- Online Payment Workflow
+- Insurance History
+- Policy Cancellation
+
+### Technology Stack
+- **Backend:** Java 21, Spring Boot, Spring Data JPA, REST APIs
+- **Frontend:** React.js, JavaScript, HTML, CSS
+- **Database:** MySQL
+- **API Documentation:** Swagger / OpenAPI
+- **API Testing:** Postman
+- **Build Tool:** Maven
+- **Version Control:** Git and GitHub
+
+### Architecture
+The application follows a microservices-based architecture with six independent backend services and a React frontend.
+
+### Developer
+Gayatri Kotnana
 
 ## Project Overview
 
